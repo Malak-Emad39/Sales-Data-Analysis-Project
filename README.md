@@ -97,11 +97,7 @@ Highlights data quality and preprocessing steps.
 
 # 📊 Project Structure
 
-```bash
-├── Mid_Project_ODC.ipynb
-├── README.md
-├── requirements.txt
-└── visuals/
+
 <img width="1237" height="596" alt="Screenshot 2026-05-20 165108" src="https://github.com/user-attachments/assets/a5f12ba7-dc5a-46fd-9d52-f159ab4c0129" />
 <img width="1229" height="599" alt="Screenshot 2026-05-20 165203" src="https://github.com/user-attachments/assets/d64806ea-bb29-459c-8017-e9fe20512bd3" />
 <img width="592" height="626" alt="Screenshot 2026-05-20 165644" src="https://github.com/user-attachments/assets/f42b802a-edad-4003-8f6b-242292ab84d1" />
